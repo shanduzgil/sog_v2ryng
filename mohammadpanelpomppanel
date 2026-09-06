@@ -1,7 +1,8 @@
 SOG Panel — X-UI (Heimdall) + Nginx Reverse Proxy + Subscription Page
 
-برای آموزش کار با پنل لطفا این ویدیو تماشا شود 
-https://m.youtube.com/watch?v=xp-FuS5LTk4
+ادرس یوتیوب مجموعه 
+
+https://www.youtube.com/@MohammadMohammadi-x9o6o
 لایک و فالو و کامنت فراموش نشه
 
 پنل مدیریت کاربران Heimdall (نسخه‌ی بهبودیافته‌ی 3x-ui) به همراه پروکسی معکوس Nginx و صفحه‌ی اشتراک اختصاصی، همگی در یک کانتینر Docker با برند SOG.
