@@ -1,8 +1,10 @@
 SOG Panel — X-UI (Heimdall) + Nginx Reverse Proxy + Subscription Page
+ادرس یوتیوب  مجموعه پمپ نت 
 
-برای آموزش کار با پنل لطفا این ویدیو تماشا شود 
-https://m.youtube.com/watch?v=xp-FuS5LTk4
+https://www.youtube.com/@MohammadMohammadi-x9o6o
+
 لایک و فالو و کامنت فراموش نشه
+
 
 پنل مدیریت کاربران Heimdall (نسخه‌ی بهبودیافته‌ی 3x-ui) به همراه پروکسی معکوس Nginx و صفحه‌ی اشتراک اختصاصی، همگی در یک کانتینر Docker با برند SOG.
 پنل، ساب‌اسکریپشن و اینباند VLESS/WebSocket از طریق یک پورت واحد (همان 3000 که Nginx روی آن گوش می‌دهد) در دسترس قرار می‌گیرند.
@@ -15,7 +17,7 @@ https://m.youtube.com/watch?v=xp-FuS5LTk4
 · صفحه‌ی گرافیکی زیبا با فونت فارسی وزیرمتن، QR کد، نوار مصرف، تاریخ تمدید شمسی و تفکیک پروتکل‌ها برای مرورگر
 · پشتیبانی از VLESS، VMESS، Trojan، Shadowsocks، Hysteria2 و TUIC
 · تنظیم خودکار Timezone روی Asia/Tehran
-· لینک‌های پشتیبانی تلگرام: ادمین @shanduzgil و کانال @sog_v2ryng
+· لینک‌های پشتیبانی تلگرام: ادمین @shanduzgil و کانال @NovaTunneli
 
 درباره‌ی دیتابیس
 
